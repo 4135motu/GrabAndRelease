@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/Test2/Content/XRFramework/Blueprints/BP_XRPawn.uasset",
+				"D:/Test2/Content/BP_InventorySlot.uasset",
+				"D:/Test2/Content/VRTemplate/VRTemplateMap_BuiltData.uasset",
+				"D:/Test2/Content/VRTemplate/VRTemplateMap.umap",
+				"D:/Test2/Content/XRFramework/Blueprints/BP_Grabbable_SmallCube.uasset"
+			]
+		}
+	]
+}
